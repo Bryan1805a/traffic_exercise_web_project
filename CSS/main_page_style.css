@@ -36,10 +36,7 @@
 }
 
 /* navbar khi scroll */
-.nav_bar.scrolled {
-  background: linear-gradient(180deg, #6290d5f2, #adbfe3e6);
-  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.4);
-}
+
 
 .nav_bar .logo {
   display: flex;
@@ -134,7 +131,7 @@ body {
   content: "";
   position: fixed;
   inset: 0;
-  background-image: url("/appthibanglaixe/Assets/pexels-joey-lu-49400-186537.jpg");
+  background-image: url("/Assets/pexels-joey-lu-49400-186537.jpg");
   background-position: center center;
   background-size: cover;
   background-repeat: no-repeat;
