@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thi 20 Cau Diem Liet</title>
+    <link
+      rel="stylesheet"
+      href="/CSS/thi_20_cau_diem_liet_style.css"
+    />
+  </head>
+  <body>
+    <!-- 🧭 Thanh điều hướng -->
+    <nav class="nav_bar">
+      <ul>
+        <li><a href="/main_page.html">Trang Chủ</a></li>
+        |
+        <li><a href="lythuyet.html">Lý Thuyết Ôn Tập</a></li>
+        |
+        <li><a href="#">Thi Thử A1</a></li>
+        |
+        <li><a href="#">20 Câu Điểm Liệt</a></li>
+      </ul>
+    </nav>
+
+    <!-- 🧠 Khu vực bài thi -->
+    <main class="exam-container">
+      <!-- 🧩 Bảng câu hỏi bên trái -->
+      <aside class="question-panel" id="questionPanel">
+        <!-- các nút câu hỏi được JS render -->
+      </aside>
+
+      <!-- 📋 Vùng nội dung câu hỏi -->
+      <section class="question-area">
+        <div id="timer" class="timer">19:00</div>
+        <div id="questions"></div>
+
+        <div id="pagination">
+          <button id="prev">⬅ Trang trước</button>
+          <span id="pageNumbers"></span>
+          <button id="next">Trang sau ➡</button>
+          <br />
+          <label for="pageInput">Nhảy đến trang:</label>
+          <input
+            type="number"
+            id="pageInput"
+            min="1"
+            value="1"
+            style="width: 60px"
+          />
+          <button id="goPage">Đi</button>
+          <div id="pageInfo"></div>
+        </div>
+
+        <!-- ✅ Nút nộp bài -->
+        <div id="submitSection" style="text-align: center; margin-top: 20px">
+          <button id="submitExamBtn">Nộp bài</button>
+        </div>
+      </section>
+    </main>
+
+    <script
+      defer
+      src="/JS/thi_20_cau_diem_liet_script.js"
+    ></script>
+  </body>
+</html>
